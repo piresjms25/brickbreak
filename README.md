@@ -2,11 +2,18 @@
 
 A free, open-source brick-breaker (Breakout-style) arcade game. Pure HTML/CSS/JS in a **single file** — no build step, no dependencies, no ads, no install.
 
+## Games in this repo
+
+| Game | File | Description |
+|---|---|---|
+| **BRICKBREAK** | `index.html` | The original: combo scoring, ball trail, paddle squash |
+| **NEON BREAKER** | `neon-breaker.html` | Neon CRT-cabinet variant: screen shake, armored bricks, drop-pod power-ups |
+
 ## Play
 
-Open `index.html` in any modern browser. That's it.
+Open `index.html` (BRICKBREAK) or `neon-breaker.html` (NEON BREAKER) in any modern browser. That's it.
 
-Or enable **GitHub Pages** (Settings → Pages → Deploy from branch → `main` / root) to play it online.
+Or enable **GitHub Pages** (Settings → Pages → Deploy from branch → `main` / root) to play both online.
 
 ## Controls
 
@@ -26,6 +33,13 @@ Or enable **GitHub Pages** (Settings → Pages → Deploy from branch → `main`
 - Synthesized sound effects via WebAudio (no audio files)
 - High score saved locally in your browser
 - Fully responsive, works with mouse, keyboard, and touch
+
+### NEON BREAKER extras
+
+- Endless levels with rising difficulty, 2-hit armored bricks from level 4
+- Power-up drop-pods: **M** multiball, **W** wide paddle, **S** slow motion, **+** extra life
+- CRT cabinet look: scanlines, flicker, vignette, screen shake
+- Same controls and zero-dependency single-file format
 
 ## License
 
